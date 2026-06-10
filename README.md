@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- [xlsx-for-ai](https://github.com/senoff/xlsx-for-ai) - 50-tool MCP server for reading, writing, diffing, auditing, redacting, and repairing Excel (.xlsx) files. Thin npm client over a hosted API; all parsing and rendering run server-side.
 
 
 <br />
